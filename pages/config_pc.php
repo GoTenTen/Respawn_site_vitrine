@@ -10,7 +10,7 @@
         <section>
             <ul  class="cards pc-cards">
                 <li>
-                    <a href="../pages/reservation.html" class="low-end">
+                    <a href="../pages/reservation.php" class="low-end">
                     <img src="../public/icones/pc.svg" alt=""> <!-- image temporaire-->
                     <h3>Le noob</h3>
                     <p>Bas de gamme</p>
@@ -23,7 +23,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="../pages/reservation.html" class="mid-end">
+                    <a href="../pages/reservation.php" class="mid-end">
                     <img src="../public/icones/pc.svg" alt=""> <!-- image temporaire-->
                     <h3>Le challenger</h3>
                     <p>Milieu de gamme</p>
@@ -36,7 +36,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="../pages/reservation.html" class="high-end">
+                    <a href="../pages/reservation.php" class="high-end">
                     <img src="../public/icones/pc.svg" alt=""> <!-- image temporaire-->
                     <h3>Le cheater</h3>
                     <p>Haut de gamme</p>
@@ -53,5 +53,5 @@
     </main>
     <?php
 
-    include "../includes/footer.php";
-?>
+        include "../includes/footer.php";
+    ?>

@@ -32,7 +32,7 @@
             <h2>Nos packs</h2>
             <ul class="cards packs">
                 <li>
-                    <a href="../pages/reservation.html">
+                    <a href="../pages/reservation.php">
                         <img src="../public/images/respawn_icone_red.svg" alt=""> <!-- image temporaire -->
                         <h3>Pack Focus</h3>
                         <p>2 h de PC challenger + 1 repas</p>
@@ -40,7 +40,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="../pages/reservation.html">
+                    <a href="../pages/reservation.php">
                         <img src="../public/images/respawn_icone_red.svg" alt=""> <!-- image temporaire -->
                         <h3>Pack Pilote</h3>
                         <p>Grand Prix + 1 h de PC challenger</p>
@@ -48,7 +48,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="../pages/reservation.html">
+                    <a href="../pages/reservation.php">
                         <img src="../public/images/respawn_icone_red.svg" alt=""> <!-- image temporaire -->
                         <h3>Pack Full Respawn</h3>
                         <p>3 h de PC cheater + session libre + 1 repas</p>
@@ -60,5 +60,5 @@
     </main>
     <?php
 
-    include "../includes/footer.php";
-?>
+        include "../includes/footer.php";
+    ?>

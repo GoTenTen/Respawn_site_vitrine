@@ -11,7 +11,7 @@
             <h2>Nos partenaires</h2>
             <ul class="cards food-cards">
                 <li>
-                    <a href="../pages/tarifs.html">
+                    <a href="../pages/tarifs.php">
                         <img src="../public/images/respawn_icone_red.svg" alt=""> <!-- image temporaire -->
                         <h3>Le Burger Boss</h3>
                         <p>Burgers et frites</p>
@@ -19,7 +19,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="../pages/tarifs.html">
+                    <a href="../pages/tarifs.php">
                         <img src="../public/images/respawn_icone_red.svg" alt=""> <!-- image temporaire -->
                         <h3>Pizza Lag</h3>
                         <p>Pizzas au feu de bois</p>
@@ -27,7 +27,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="../pages/tarifs.html">
+                    <a href="../pages/tarifs.php">
                         <img src="../public/images/respawn_icone_red.svg" alt=""> <!-- image temporaire -->
                         <h3>Green Buff</h3>
                         <p>Bowls et snacking healthy</p>
@@ -42,11 +42,11 @@
                 <li>Commande au comptoir ou directement depuis ton poste</li>
                 <li>Livraison à ta station de jeu, sans quitter ta partie</li>
                 <li>Distributeurs de boissons et snacks en libre-service 24 h/24</li>
-                <li>Repas inclus dans certains packs, voir <a href="../pages/tarifs.html#packs">nos tarifs</a></li>
+                <li>Repas inclus dans certains packs, voir <a href="../pages/tarifs.php#packs">nos tarifs</a></li>
             </ul>
         </section>
     </main>
     <?php
 
-    include "../includes/footer.php";
-?>
+        include "../includes/footer.php";
+    ?>

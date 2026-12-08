@@ -9,10 +9,10 @@
         <div class="hero">
             <h1>Respawn Gaming Lounge</h1>
             <p class="slogan">Gaming · Karting · Food</p>
-            <a href="pages/reservation.html" class="bouton">Réserver</a>
+            <a href="pages/reservation.php" class="bouton">Réserver</a>
         </div>
         <section>
-            <h2>Qui sommes nous...</h2>
+            <h2>Qui sommes-nous...</h2>
             <p>
                 Nous sommes un gaming lounge qui veut te faire passer des sessions de jeu comme jamais auparavant. Entre gaming, coaching, tournois, karting ou pause repas, l'objectif est que tu ne manques de rien ici.
             </p>
@@ -24,27 +24,27 @@
                 <p>
                     Chez Respawn, on met à ta disposition de vraies machines de guerre, taillées pour tes besoins. Si tu veux les PC les plus performants, avec du matériel plus puissant, pense à réserver ta machine au préalable !
                 </p>
-                <a href="pages/config_pc.html" class="bouton">Nos PCs</a>
+                <a href="pages/config_pc.php" class="bouton">Nos PCs</a>
             </section>
             <section>
-                <h2>Entre deux games, joues dans la vraie vie</h2>
+                <h2>Entre deux games, joue dans la vraie vie</h2>
                 <p>
                     Si ta session ne se passe pas comme prévu, ou si tu veux simplement changer de monde, rejoins d'autres pilotes dans des courses de karting effrénées. Tu pourrais même repartir avec un trophée !
                 </p>
-                <a href="pages/karting.html" class="bouton">Le karting</a>
+                <a href="pages/karting.php" class="bouton">Le karting</a>
             </section>
             <section>
                 <h2>Ou fais le plein d'énergie</h2>
                 <p>
                     Découvre les distributeurs et les repas à la carte, parfois compris dans la formule, disponibles sur place ou livrés directement à ta station de jeu si tu es trop focus dans tes games.
                 </p>
-                <a href="pages/restauration.html" class="bouton">La carte</a>
+                <a href="pages/restauration.php" class="bouton">La carte</a>
             </section>
         </div>
         <section>
             <h2>Actualité des respawners</h2>
             <ul class="cards actus">
-                <li><a href="pages/actus.html"> <!-- Redirection temporaire -->
+                <li><a href="pages/vierespawn.php"> 
                         <div class="card-visuel">
                             <img src="public/images/respawn_icone_red.svg" alt="placeholder">
                             <span class="tag tournoi">TOURNOI</span>
@@ -53,7 +53,7 @@
                         <time datetime="2000-01-01">date</time>
                     </a>
                 </li>
-                <li><a href="pages/actus.html"> <!-- Redirection temporaire -->
+                <li><a href="pages/vierespawn.php"> 
                         <div class="card-visuel">
                             <img src="public/images/respawn_icone_red.svg" alt="placeholder">
                             <span class="tag collab">COLLAB</span>
@@ -62,7 +62,7 @@
                         <time datetime="2000-02-01">date</time>
                     </a>
                 </li>
-                <li><a href="pages/actus.html"> <!-- Redirection temporaire -->
+                <li><a href="pages/vierespawn.php"> 
                         <div class="card-visuel">
                             <img src="public/images/respawn_icone_red.svg" alt="placeholder">
                             <span class="tag karting">KARTING</span>
@@ -71,7 +71,7 @@
                         <time datetime="2000-03-01">date</time>
                     </a>
                 </li>
-                <li><a href="pages/actus.html"> <!-- Redirection temporaire -->
+                <li><a href="pages/vierespawn.php"> 
                         <div class="card-visuel">
                             <img src="public/images/respawn_icone_red.svg" alt="placeholder">
                             <span class="tag cheater">CHEATER</span>
@@ -80,7 +80,7 @@
                         <time datetime="2000-04-01">date</time>
                     </a>
                 </li>
-                <li><a href="pages/actus.html"> <!-- Redirection temporaire -->
+                <li><a href="pages/vierespawn.php"> 
                         <div class="card-visuel">
                             <img src="public/images/respawn_icone_red.svg" alt="placeholder">
                             <span class="tag food">FOOD</span>
@@ -89,7 +89,7 @@
                         <time datetime="2000-05-01">date</time>
                     </a>
                 </li>
-                <li><a href="pages/actus.html"> <!-- Redirection temporaire -->
+                <li><a href="pages/vierespawn.php"> 
                         <div class="card-visuel">
                             <img src="public/images/respawn_icone_red.svg" alt="placeholder">
                             <span class="tag gaming">GAMING</span>
@@ -98,7 +98,7 @@
                         <time datetime="2000-06-01">date</time>
                     </a>
                 </li>
-                <li><a href="pages/actus.html"> <!-- Redirection temporaire -->
+                <li><a href="pages/vierespawn.php"> 
                         <div class="card-visuel">
                             <img src="public/images/respawn_icone_red.svg" alt="placeholder">
                             <span class="tag event">EVENT</span>
@@ -107,7 +107,7 @@
                         <time datetime="2000-07-01">date</time>
                     </a>
                 </li>
-                <li><a href="pages/actus.html"> <!-- Redirection temporaire -->
+                <li><a href="pages/vierespawn.php"> 
                         <div class="card-visuel">
                             <img src="public/images/respawn_icone_red.svg" alt="placeholder">
                             <span class="tag infos">INFOS</span>
