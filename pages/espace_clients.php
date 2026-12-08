@@ -51,7 +51,7 @@
                 </fieldset>
 
                 <p><a href="#">Mot de passe oublié ?</a></p>
-                <p>Pas encore de compte ? <a href="#">Créer un compte</a></p>
+                <p>Pas encore de compte ? <a href="inscription.php">Créer un compte</a></p>
             </form>
         </section>
     </main>
