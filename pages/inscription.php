@@ -56,7 +56,7 @@
             ]);
 
             $_SESSION["message"] = "Compte créé, tu peux te connecter.";
-            header("Location: espace_clients.php");
+            header("Location: espace_client.php");
             exit;
         }
     }
@@ -100,7 +100,7 @@
                     <button type="submit">Créer mon compte</button>
                 </fieldset>
 
-                <p>Déjà un compte ? <a href="espace_clients.php">Se connecter</a></p>
+                <p>Déjà un compte ? <a href="espace_client.php">Se connecter</a></p>
             </form>
         </section>
     </main>

@@ -42,7 +42,7 @@
                     "role"      => $client["role"]
                 ];
 
-                header("Location: espace_clients.php");
+                header("Location: espace_client.php");
                 exit;
             }
         }
