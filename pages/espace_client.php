@@ -14,6 +14,15 @@
     $css = ["formulaires.css"];
 
     $erreur = "";
+
+    if (isset($_POST["deconnexion"])){
+        unset($_SESSION["client"]);
+        $_SESSION["message"] = "Vous êtes déconnecté";
+
+        header("Location: espace_client.php");
+        exit;
+    }
+
     if ($_SERVER["REQUEST_METHOD"] === "POST"){
         $email = trim($_POST["email"] ?? "");
         $mdp = $_POST["mdp"] ?? "";
@@ -37,9 +46,9 @@
             else{
                 $_SESSION["client"] = [
                     "id_client" => $client["id_client"],
-                    "prenom"    => $client["prenom"],
-                    "pseudo"    => $client["pseudo"],
-                    "role"      => $client["role"]
+                    "prenom" => $client["prenom"],
+                    "pseudo" => $client["pseudo"],
+                    "role" => $client["role"]
                 ];
 
                 header("Location: espace_client.php");
@@ -48,33 +57,20 @@
         }
     }
 
-    include "../includes/header.php";
+    include __DIR__ . "/../includes/header.php";
 ?>
     <main>
         <h1>Espace client</h1>
-        <?php if ($message_flash !== "") {?>
-        <p class="message_succes"><?= htmlspecialchars($message_flash); ?></p><?php } ?>
-        <section>
-            <form method="post">
-                <fieldset>
-                    <legend>Connexion</legend>
-                    <?php if ($erreur !== "") {?>
-                    <p class="erreur"><?= htmlspecialchars($erreur); ?></p><?php } ?>
-                    <label for="email">E-mail</label>
-                    <input type="email" id="email" name="email">
+        <?php
 
-                    <label for="mdp">Mot de passe</label>
-                    <input type="password" id="mdp" name="mdp">
-
-                    <button type="submit">Se connecter</button>
-                </fieldset>
-
-                <p><a href="#">Mot de passe oublié ?</a></p>
-                <p>Pas encore de compte ? <a href="inscription.php">Créer un compte</a></p>
-            </form>
-        </section>
+            if (isset($_SESSION["client"])) {
+                require __DIR__ . "/../includes/espace_client_connected.php";
+            } else {
+                require __DIR__ . "/../includes/espace_client_notconnected.php";
+            }
+        ?>
     </main>
     <?php
 
-        include "../includes/footer.php";
+        include __DIR__ . "/../includes/footer.php";
     ?>
